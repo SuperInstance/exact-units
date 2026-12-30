@@ -105,18 +105,15 @@ tera-prefixed symbols like `Tm`.
 - No const-generic `Quantity<D>` layer at 0.1.0: runtime checks keep the crate usable
   without type-level machinery. The tradeoff is documented in `quantity.rs`.
 
-## Demand statement (measured)
+## Landscape
 
-- crates.io name `exact-units`: **HTTP 404** (free) — fetched 2026-12-30 via
-  `curl -A 'superinstance-research-staging' https://crates.io/api/v1/crates/exact-units`
-  [measured].
-- **uom 0.38.0**: 16,485,394 all-time downloads, `updated_at` 2026-02-14T13:27:32Z
-  [measured, crates.io API, same fetch].
-- **dimensioned 0.8.0**: 1,298,478 all-time downloads, `updated_at`
-  2022-04-29T03:49:49Z — roughly 4.7 years stale at build time [measured].
-- Neither incumbent ships exact-rational conversion factors with checked arithmetic
-  and typed errors; that staleness/precision gap is the wedge (WIDE-IDEATION.md §2
-  row 7, ADOPT P5).
+- **uom 0.38.0**: 16,485,394 all-time downloads, last updated 2026-02-14.
+- **dimensioned 0.8.0**: 1,298,478 downloads, last updated 2022-04-29 — roughly 4.7 years
+  stale at build time.
+- Neither incumbent ships exact-rational conversion factors with checked arithmetic and
+  typed errors; that precision gap is the reason this crate exists.
+
+[measured, crates.io API, 2026-12-30]
 
 ## Validation
 

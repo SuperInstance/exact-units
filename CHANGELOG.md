@@ -1,4 +1,9 @@
-# Changelog
+# Changelog## [0.1.1] - 2026-12-30
+
+### Changed
+- README: replaced internal-process sections (demand statements, naming notes) with user-facing scope and landscape text. No code changes.
+
+
 
 All notable changes to this crate will be documented in this file.
 
