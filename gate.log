@@ -1,0 +1,113 @@
+ROOTGATE exact-units msrv=1.79.0 feat=none src=/home/proart/tmp/wt-grok5-prose/.research-cache/rnd/prose/exact-units
+--- prereg sidecars
+--- prereg md hashes
+=== stable_test
+   Compiling exact-units v0.1.3 (/home/proart/tmp/rootgate/exact-units)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 2.51s
+     Running unittests src/lib.rs (target/debug/deps/exact_units-662255a88c9a8285)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/catalog.rs (target/debug/deps/catalog-14bac82091e4c0a4)
+
+running 10 tests
+test convert_exact_is_one_application ... ok
+test dimension_algebra_checked ... ok
+test case_sensitive_lookup ... ok
+test exact_constants ... ok
+test overflow_is_typed_not_silent ... ok
+test knot_and_mph_base_factors ... ok
+test golden_factors ... ok
+test quantity_runtime_checked ... ok
+test rational_display_and_arithmetic ... ok
+test unknown_unit_is_typed ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/properties.rs (target/debug/deps/properties-e8787656cf8e7ba0)
+
+running 4 tests
+test catalog_shape_invariants ... ok
+test known_bad_dimension_combos_rejected ... ok
+test roundtrip_identity_exact ... ok
+test factor_composition_exact ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s
+
+   Doc-tests exact_units
+
+running 9 tests
+test src/unit.rs - unit::Unit::factor_to (line 82) ... ok
+test src/quantity.rs - quantity::Quantity::convert_to (line 53) ... ok
+test src/dimension.rs - dimension (line 8) ... ok
+test src/unit.rs - unit::Unit::lookup (line 124) ... ok
+test src/rational.rs - rational::Rational::new (line 28) ... ok
+test src/unit.rs - unit::factor (line 152) ... ok
+test src/lib.rs - (line 32) ... ok
+test src/constants.rs - constants::C_M_PER_S (line 12) ... ok
+test src/unit.rs - unit::convert_exact (line 170) ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.89s
+
+stable_test_EXIT=0
+=== msrv_test
+warning: unused manifest key: package.autolib
+   Compiling exact-units v0.1.3 (/home/proart/tmp/rootgate/exact-units)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 4.14s
+     Running unittests src/lib.rs (target/debug/deps/exact_units-a2e7abedab955214)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/catalog.rs (target/debug/deps/catalog-1a5a5510f3db6722)
+
+running 10 tests
+test dimension_algebra_checked ... ok
+test exact_constants ... ok
+test quantity_runtime_checked ... ok
+test overflow_is_typed_not_silent ... ok
+test golden_factors ... ok
+test rational_display_and_arithmetic ... ok
+test knot_and_mph_base_factors ... ok
+test unknown_unit_is_typed ... ok
+test convert_exact_is_one_application ... ok
+test case_sensitive_lookup ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/properties.rs (target/debug/deps/properties-41bf9c00c960d9dc)
+
+running 4 tests
+test catalog_shape_invariants ... ok
+test known_bad_dimension_combos_rejected ... ok
+test roundtrip_identity_exact ... ok
+test factor_composition_exact ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.27s
+
+   Doc-tests exact_units
+
+running 9 tests
+test src/quantity.rs - quantity::Quantity::convert_to (line 53) ... ok
+test src/rational.rs - rational::Rational::new (line 28) ... ok
+test src/constants.rs - constants::C_M_PER_S (line 12) ... ok
+test src/dimension.rs - dimension (line 8) ... ok
+test src/unit.rs - unit::Unit::lookup (line 124) ... ok
+test src/unit.rs - unit::convert_exact (line 170) ... ok
+test src/unit.rs - unit::factor (line 152) ... ok
+test src/lib.rs - (line 32) ... ok
+test src/unit.rs - unit::Unit::factor_to (line 82) ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.37s
+
+msrv_test_EXIT=0
+=== clippy1101
+    Checking exact-units v0.1.3 (/home/proart/tmp/rootgate/exact-units)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.94s
+clippy1101_EXIT=0
+=== fmt
+fmt_EXIT=0
+SUMMARY exact-units feat=none stable=0 msrv=0 clippy=0 fmt=0 prereg=0

@@ -45,6 +45,10 @@ property alone would NOT have caught them, which is itself a finding.
 | Crate | Version | Downloads | updated_at | Note |
 |---|---|---|---|---|
 | exact-units | — | — | — | **HTTP 404** (name free) |
+
+The HTTP 404 row is the 2026-12-30 demand measurement. The crate was
+subsequently published on crates.io; max version at this prose correction
+is 0.1.2. [verified-by-fetch]
 | uom | 0.38.0 | 16,485,394 | 2026-02-14T13:27:32Z | active; float/macro dimensional analysis, no exact-rational factor path found |
 | dimensioned | 0.8.0 | 1,298,478 | 2022-04-29T03:49:49Z | **stale ≈ 4.7 years**; compile-time typenum approach |
 
@@ -104,7 +108,9 @@ accuracy.
 | `cargo package` | 16 files, 85.5 KiB, verified |
 | `cargo build --release --target thumbv7em-none-eabihf` | builds (target pre-installed) |
 
-Not published, not committed (per task gates).
+The 0.1.0 build session did not publish or commit (per that session's task
+gates). The crate was subsequently published on crates.io; max version at
+this prose correction is 0.1.2. [verified-by-fetch]
 
 ## 7. Design decisions (documented)
 

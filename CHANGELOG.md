@@ -1,4 +1,11 @@
-# Changelog## [0.1.1] - 2026-12-30
+# Changelog## [0.1.3] - 2027-01-01
+
+### Changed
+- RESULTS.md: the 0.1.0 gate log no longer says the crate is unpublished.
+  The crate was subsequently published on crates.io. The 2026-12-30 HTTP 404
+  demand measurement stays, qualified as history. No code change.
+
+## [0.1.1] - 2026-12-30
 
 ### Changed
 - README: replaced internal-process sections (demand statements, naming notes) with user-facing scope and landscape text. No code changes.
